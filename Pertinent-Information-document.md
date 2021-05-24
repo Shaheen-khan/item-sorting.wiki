@@ -41,26 +41,26 @@ results into the object being collected in the appropriate section of the collec
 * Conveyor Belt : Conveyor belt is mounted on the rollers. Conveyor belt system carries the objects till the
 collector bucket and the object falls in the appropriate section.
 
-![https://github.com/Shaheen-khan/item-sorting/wiki/_new](https://www.shutterstock.com/image-illustration/boxes-on-conveyor-roller-3d-rendering-573099904)
 
 * DC Motors
 
-![https://github.com/Shaheen-khan/item-sorting/wiki/_new](https://www.shutterstock.com/image-vector/dc-motor-colored-black-outline-1102522121)
+
 
 * Load Cell : Load cell is a mechatronic component which generates an analog output proportional to
 weight. Load cell is mounted just below
 the conveyor belt with the help of metal strips.
 
-![https://github.com/Shaheen-khan/item-sorting/wiki/_new](https://www.shutterstock.com/image-vector/weighing-load-cell-sensor-1213033663)
+
 
 
 * Rollers : Rollers are made of acrylic fiber. The input roller receives the rotation from the DC motor and
 drives the conveyor.
 
+
 * Sensor: A sensor is a device that converts the data (Analog) into data that a computer can understand using ADC (Analog to Digital converter).
 An example is hx711 which is commonly used in weighing machines.
 
-![https://github.com/Shaheen-khan/item-sorting/wiki/_new](https://www.google.com/search?q=hx711+module+image&sxsrf=ALeKk02yn9yFIDkAqhRRvSUguwHSZTuzFQ:1621844995047&source=lnms&tbm=isch&sa=X&ved=2ahUKEwiIv7228-HwAhXzzDgGHdTmBuAQ_AUoAXoECAEQAw&biw=1492&bih=730#imgrc=AItvmVQET451mM)
+
 
 * Indicators: Indicators are used to monitor the system attributes to prescribed value or state condition and acts as an indicator signal, accident signal, fault signal if it is not accordance with system design.
 
