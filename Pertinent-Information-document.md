@@ -68,3 +68,8 @@ An example is hx711 which is commonly used in weighing machines.
 
 ***
 
+Sources:
+https://ijritcc.org/download/conferences/ICIIIME_2017/ICIIIME_2017_Track/1499064108_03-07-2017.pdf
+
+https://ijritcc.org/download/conferences/ICIIIME_2017/ICIIIME_2017_Track/1499064108_03-07-2017.pdf
+
